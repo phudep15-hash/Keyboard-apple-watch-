@@ -1,0 +1,6 @@
+{
+  "name": "WatchKey VN",
+  "description": "Bàn phím kiểu Apple Watch nền đen chữ trắng cho Android 7+, hỗ trợ tiếng Việt Telex, Sticker và 3 chế độ: Vẽ chữ tiếng Việt, Mic song ngữ Việt-Anh có sửa chữ, và Bàn phím gọn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

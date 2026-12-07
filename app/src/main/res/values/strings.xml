@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">WatchKey VN</string>
+    <string name="ime_name">WatchKey VN (Apple Watch Style)</string>
+    <string name="subtype_vi_vn">Tiếng Việt (Telex • Vẽ • Mic)</string>
+    <string name="subtype_en_us">English (WatchKey)</string>
+
+    <string name="mode_keyboard">Phím</string>
+    <string name="mode_draw">Vẽ chữ</string>
+    <string name="mode_voice">Mic</string>
+    <string name="stickers_label">Sticker</string>
+
+    <string name="setup_title">WatchKey VN</string>
+    <string name="setup_subtitle">Bàn phím màn hình đồng hồ • Nền đen chữ trắng • Android 7+</string>
+    <string name="btn_enable_ime">1. Bật WatchKey trong Cài đặt</string>
+    <string name="btn_select_ime">2. Chọn WatchKey làm bàn phím</string>
+    <string name="btn_grant_mic">Cấp quyền Micro</string>
+    <string name="mic_permission_granted">Đã cấp quyền Micro</string>
+    <string name="ime_enabled_badge">Đã bật trong hệ thống</string>
+    <string name="ime_active_badge">Đang dùng làm bàn phím chính</string>
+    <string name="ime_disabled_badge">Chưa bật trong Cài đặt</string>
+    <string name="test_input_hint">Thử nhập tiếng Việt, vẽ chữ, nói hoặc gửi sticker…</string>
+</resources>
